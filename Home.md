@@ -1,16 +1,3 @@
-## PowerShell info
-
-The script is tested to work with PowerShell 5.1 and 7+, but support depends on what the Azure module (Az.Storage) supports.
-Its highly recommended to use PowerShell 7.x or higher. Remove the #Requires -Version 7.0 in the first line, if you want to use PowerShell 5.1.
-
-The module used (Az.Storage) are present on Azure Automation hosts, but must be installed manually (using Install-Module) if running on private host.
-
-Script is currently tested with:
-
-| Module Name | Module Version |
-|-------------|----------------|
-| Az.Storage | 8.0.0 |
-
 ## How does it work?
 
 For the script to access Azure DevOps, it uses the REST API provided by DevOps.
@@ -29,10 +16,22 @@ If you run it locally, with your account - you must have access to the repositor
 Running as a Runbook in Azure Automation, using either System Assigned or User Assigned Managed Identity is also possible.
 The identity just needs to be added into Azure DevOps and granted access to the repository, as a normal user.
 
+## PowerShell info
+
+The script is tested to work with PowerShell 5.1 and 7+, but support depends on what the Azure module (Az.Storage) supports.
+Its highly recommended to use PowerShell 7.x or higher. Remove the #Requires -Version 7.0 in the first line, if you want to use PowerShell 5.1.
+
+The module used (Az.Storage) are present on Azure Automation hosts, but must be installed manually (using Install-Module) if running on private host.
+
+Script is currently tested with:
+
+| Module Name | Module Version |
+|-------------|----------------|
+| Az.Storage | 8.0.0 |
 
 ## Disclaimer
 
-Use at your own risk. ANd by risk, I mean you are responsible for veriying backups run, get uploaded and files are not corrupt.
+Use at your own risk. And by risk, I mean you are responsible for veriying backups run, get uploaded and files are not corrupt.
 
 Its highly recommended to verify that:
 
