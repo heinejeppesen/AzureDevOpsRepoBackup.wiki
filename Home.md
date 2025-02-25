@@ -13,7 +13,7 @@ Running as a Runbook in Azure Automation, using either System Assigned or User A
 The identity just needs to be added into Azure DevOps and granted access to the repository, as a normal user.
 
 ## Documentation
-Please refer to the documentation on how to run it automatically from [Azure Automation](wiki/Run-from-Azure-Automation-Runbook) or [manually](wiki/Run-from-Azure-Automation-Runbook)
+Please refer to the documentation on how to run it automatically from [Azure Automation](wiki/Run-from-Azure-Automation-Runbook) or [manually](wiki/Run-Manually)
 
 ## PowerShell info
 
