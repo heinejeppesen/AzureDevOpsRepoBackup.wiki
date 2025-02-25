@@ -1,4 +1,4 @@
-# Setup Automation Account
+# 1 Setup Automation Account
 This documentation will not cover the basics of setting up an Azure Automation account.
 
 It also does not provide any explanation to System- or User Assigned Identities and the differences/advantages/disadvantages to these.
@@ -21,7 +21,7 @@ Proceeding with System assigned, click the Status to On and click Save.
 
 Now we have an account and we can grant that account some permissions in Azure DevOps.
 
-# Azure DevOps.
+# 2 Azure DevOps.
 Open Azure DevOps - my test organization is called "BetaPlace", so https://dev.azure.com/BetaPlace for me in a browser.
 
 Go to "Organization settings" in the lower left corner and choose Users.
@@ -44,7 +44,7 @@ Click Add.
 
 It takes a few seconds to add the service principal.
 
-##Azure DevOps project access.
+## Azure DevOps project access.
 If you previously selected only a single or a few project to grant access to, you can see/revoke this access under each Project's 'Project settings'.
 
 The identity should be present in the "Contributors" group.
@@ -68,7 +68,7 @@ The identity now has full access to all repositories, branches, pipelines,  and 
 
 If you know of a better way to limit scope, please let me know.
 
-# Setup Storage Account
+# 3 Setup Storage Account
 Create an Azure Storage Account.
 
 I will only document the things relevant to the solution.
@@ -129,7 +129,7 @@ So if you only want to keep backups for i.e. 12 months, it's possible to have li
 Examples of this can be found here: https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-policy-configure
 
 
-# Prepare script
+# 4 Prepare script
 Grab a copy of the PowerShell script 'AzureDevOpsRepoBackup.ps1' in the solution and open it in your favorite editor.
 
 In the top of the script, variables needs updating to fit your environment.
@@ -159,7 +159,7 @@ I suggest you leave them for initial testing and only change if necessary.
 
 Consider saving the file locally at this point.
 
-# Setup Azure Automation Runbook
+# 5 Setup Runbook
 The runbook is where the solution is being run from. Automation runbooks is a very cost efficient way of running lightweight solutions, like this one.
 
 Runbooks can be run manually, triggered by event or webhook or scheduled.
@@ -225,7 +225,7 @@ Please note it takes a few minutes to start, execute and finish the runbook.
 Go to the Storage Account container and use the 'Storage Browser' to look inside the Blob Containers.
 ![BackupResult](image-16.png)
 
-### Logging / Script output
+## Logging / Script output
 Output including caught errors can be found under 'All Logs' when looking at the job.
 
 ![Logging](image-15.png)
