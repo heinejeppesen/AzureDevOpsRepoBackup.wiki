@@ -1,4 +1,4 @@
-#Run script manually
+# Run script manually
 In order to run the script manually, like from a Terminal, from VSCode or even as a scheduled task inside Windows using a classic service account, use the following method.
 
 You still need to setup access in DevOps and Storage account, the same way as documented in the automated way.

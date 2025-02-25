@@ -1,4 +1,4 @@
-#Setup Automation Account
+# Setup Automation Account
 This documentation will not cover the basics of setting up an Azure Automation account.
 
 It also does not provide any explanation to System- or User Assigned Identities and the differences/advantages/disadvantages to these.
@@ -7,7 +7,7 @@ Please read Microsoft's documentation on these subjects.
 
 The Automation account for the documentation is called 'aaDevOpsBackup'
 
-##Identity
+## Identity
 To connect to resources, an account is required to access them.
 
 Azure Automation provides the ability to use either a System- or User Assigned Identity. It's up to you to decide which to use, but the documentation is for using a System Managed Identity.
@@ -21,7 +21,7 @@ Proceeding with System assigned, click the Status to On and click Save.
 
 Now we have an account and we can grant that account some permissions in Azure DevOps.
 
-#Azure DevOps.
+# Azure DevOps.
 Open Azure DevOps - my test organization is called "BetaPlace", so https://dev.azure.com/BetaPlace for me in a browser.
 
 Go to "Organization settings" in the lower left corner and choose Users.
@@ -52,7 +52,7 @@ Here you can remove it, to revoke direct access or on new projects, add it to be
 
 Please be aware you need to maintain this access - Add for new projects.
 
-##Azure DevOps - Access to all projects
+## Azure DevOps - Access to all projects
 In order to backup all projects, existing and future ones, with minimal effort, this method can be used.
 
 Please note this does grant significant permissions to all projects, so you must restrict access to your Automation Account / User identity.
@@ -68,7 +68,7 @@ The identity now has full access to all repositories, branches, pipelines,  and 
 
 If you know of a better way to limit scope, please let me know.
 
-#Setup Storage Account
+# Setup Storage Account
 Create an Azure Storage Account.
 
 I will only document the things relevant to the solution.
