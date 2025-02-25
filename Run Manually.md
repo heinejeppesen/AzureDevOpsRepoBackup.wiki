@@ -1,4 +1,3 @@
-# Run script manually
 In order to run the script manually, like from a Terminal or from VSCode, use the following method.
 
 You still need to setup access in DevOps and Storage account, the same way as documented in the automated way.
