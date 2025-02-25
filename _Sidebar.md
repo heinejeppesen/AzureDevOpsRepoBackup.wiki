@@ -1,1 +1,0 @@
-Please post issues with the solution, including documentation, under [Issues](../../issues/)

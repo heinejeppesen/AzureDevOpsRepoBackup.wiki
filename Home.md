@@ -1,5 +1,4 @@
-## How does it work?
-
+# How does it work?
 For the script to access Azure DevOps, it uses the REST API provided by DevOps.
 
 The script gets all or specified projects and goes through those projects to find any repositories and branches in each.
@@ -12,6 +11,9 @@ If you run it locally, with your account - you must have access to the repositor
 
 Running as a Runbook in Azure Automation, using either System Assigned or User Assigned Managed Identity is also possible.
 The identity just needs to be added into Azure DevOps and granted access to the repository, as a normal user.
+
+## Documentation
+Please refer to the documentation 
 
 ## PowerShell info
 
