@@ -32,7 +32,7 @@ Click Add users in the right top side.
 
 At 'Users or Service Principals' enter the name of the Azure Automation account created earlier. In my case 'aaDevOpsBackup'. If you are using a User assiged identity, it's the name of the user identity.
 
-Set 'Access level' to 'Stakeholder'. This is very important, as Basic does not grant the permission to export.
+Leave 'Access level' at 'Basic'.
 
 If you only plan on backing up a single or a few project, you can choose it here. Otherwise leave 'Add to Projects' empty for now.
 
